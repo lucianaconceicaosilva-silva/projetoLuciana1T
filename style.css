@@ -15,9 +15,35 @@
     .tema-escuro{
 --cor-primaria:#a6cefe;
 --cor-secundaria:#98caff;
+--cor-fundo:#0f172a;
+--cor-texto: #ffffff;
+--cor-contraste: #1e293b;
+--cor-botao: #151428;
 
     }
-      
+.tema-escuro p {
+          color: var(--cor-texto);
+      }
+.tema-escuro header p {
+    color: var(--cor-contraste);
+    font-weight: 600;
+}
+.tema-escuro button {
+    border: none;
+    back-ground-color: var(--cor-botao);
+    color:var(--cor-texto);
+}
+.tema-escuro article{
+    background-color: #f7eeee0c;
+}
+.tema-escuro h2{
+    color: var(--cor-primaria);
+}
+.tema-escuro .artigo-autor{
+    color: var(--cor-secundaria);
+}
+.tema-escuro .btn-tema-escuro{
+    background-color: var(--cor-secundaria);
 
       
       
@@ -61,3 +87,12 @@
       .artigo-autor {
           font-weight: bold;
       }
+     .btn-tema-escuro {
+         position: fixed;
+         bottom:16px;
+         rigth:16px;
+         font-size:32px;
+         padding:12px;
+         background-color: var(--cor-primaria);
+         border-radius:50%;
+         
