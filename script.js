@@ -19,5 +19,9 @@ const botoes = document.querySelectorAll("button");
   btnTemaEscuro.addEventListener("click", mudaTema) ;
   function mudaTema() {
     const corpoPagina = document.body;
-    if (corpoPagina.classList.contains(tema-escuro)) {}
+    if (corpoPagina.classList.contains(tema-escuro)) {
+      corpoPagina.classlist.remove("tema-escuro");
+    } else {
+      corpoPagina.classlist.add("tema-escuro");
+    }
   }
